@@ -6,13 +6,7 @@ A developer trend agent that discovers trending repos on **GitHub** and top stor
 
 ## Architecture
 
-```
-User → ADK Agent (Gemini 2.5 Flash) → MCP Server → GitHub API
-                                                  → Hacker News API
-```
-
-- **Agent** (Cloud Run) — understands user queries, routes to MCP tools
-- **MCP Server** (Cloud Run) — connects to GitHub + HN APIs, provides structured data
+![Architecture Diagram](architecture.png)
 
 ## MCP Tools
 
