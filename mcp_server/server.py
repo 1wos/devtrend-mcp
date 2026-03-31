@@ -231,4 +231,4 @@ def get_hn_ask_stories(limit: int = 10) -> str:
 
 
 if __name__ == "__main__":
-    mcp.run(transport="sse")
+    mcp.run(transport="sse", port=int(os.environ.get("PORT", 8080)))

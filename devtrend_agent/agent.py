@@ -5,7 +5,7 @@ from __future__ import annotations
 import os
 
 from google.adk.agents import Agent
-from google.adk.tools.mcp_tool import MCPToolset, SseClientParams
+from google.adk.tools.mcp_tool import MCPToolset, SseConnectionParams
 
 MCP_SERVER_URL = os.environ.get("MCP_SERVER_URL", "http://localhost:8080/sse")
 
@@ -53,6 +53,6 @@ root_agent = Agent(
     ),
     instruction=_SYSTEM_INSTRUCTION,
     tools=[
-        MCPToolset(connection_params=SseClientParams(url=MCP_SERVER_URL)),
+        MCPToolset(connection_params=SseConnectionParams(url=MCP_SERVER_URL)),
     ],
 )
